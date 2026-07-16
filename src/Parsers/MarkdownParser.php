@@ -498,7 +498,8 @@ class MarkdownParser extends AbstractParser implements ParserInterface
 
                 if ($linkHref) {
                     $link = TextLink::make($linkHref, '', $linkText);
-                } else {
+                }
+                else {
                     $link = null;
                 }
 
